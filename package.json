@@ -1,0 +1,20 @@
+{
+  "name": "opencode-decision-model",
+  "version": "0.2.0",
+  "description": "OpenCode plugin: auto-approve harmless permission requests — deterministic provably-read-only fast path plus a local decision-model (Jev-style) classifier for the rest",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node test-runner.cjs",
+    "test:integration": "node test-runner.cjs integration",
+    "calibrate": "node test-runner.cjs calibrate"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
