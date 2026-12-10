@@ -32,7 +32,7 @@ Requires any Node ≥ 18 (for the installer only; the plugin itself needs only
 OpenCode).
 
 ```sh
-git clone https://github.com/<you>/opencode-decision-model
+git clone https://github.com/akrowbat/opencode-decision-model
 cd opencode-decision-model
 node install.mjs
 ```
